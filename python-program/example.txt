@@ -1,0 +1,2 @@
+Hello, this is my first file!
+I am learning how to write and read files in Python.
